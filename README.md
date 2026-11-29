@@ -38,7 +38,7 @@ arithmetic with different batch sizes.
 ## Installation
 
 ```bash
-git clone <this repository> afr && cd afr
+git clone https://github.com/Vshayan/Antithetic-Flow-Matching && cd Antithetic-Flow-Matching
 python -m venv venv && source venv/bin/activate
 pip install -r requirements.txt
 ```
@@ -67,7 +67,8 @@ The flow model is trained on the rest. The held-out images used in the paper are
 
 ## Quick start with the released checkpoints
 
-Download `afr_mvtec.pt`, `afr_visa.pt` and `afr_btad.pt` (EMA weights, about 520 MB each) from the release page of this repository.
+Download `afr_mvtec.pt`, `afr_visa.pt` and `afr_btad.pt` (EMA weights, about 520 MB each) from the
+[releases page](https://github.com/Vshayan/Antithetic-Flow-Matching/releases) into `checkpoints/`.
 
 ```bash
 python -m afr.features --dataset mvtec                          # DINOv2 features of all splits, about 9 GB for MVTec AD
