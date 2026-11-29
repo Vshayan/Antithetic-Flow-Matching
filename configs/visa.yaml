@@ -1,0 +1,4 @@
+# VisA, first stage: 40k steps. The paper's model continues this run to 95k steps with configs/visa_continue.yaml.
+dataset: visa
+model:
+  grad_checkpoint: true

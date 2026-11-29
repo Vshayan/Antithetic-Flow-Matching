@@ -1,0 +1,3 @@
+# DiT-B on the 16 x 16 grid, VisA, first stage (40k steps). Continued to 95k steps by visa16_dit_continue.yaml.
+dataset: visa
+feature: F-DINO-16

@@ -1,0 +1,5 @@
+# ADM-style U-Net (base width 192, multipliers 1, 2, 4, attention at the two lower resolutions), MVTec AD, 16 x 16.
+dataset: mvtec
+feature: F-DINO-16
+model:
+  arch: unet

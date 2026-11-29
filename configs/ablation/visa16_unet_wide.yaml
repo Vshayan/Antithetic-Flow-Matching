@@ -1,0 +1,9 @@
+# Wide U-Net, VisA, 16 x 16.
+dataset: visa
+feature: F-DINO-16
+model:
+  arch: unet
+  base: 384
+  mult: [1, 2]
+  num_res: 2
+  attn_levels: [0, 1]

@@ -1,0 +1,3 @@
+# DiT-B on the 16 x 16 grid (224 x 224 input), MVTec AD.
+dataset: mvtec
+feature: F-DINO-16

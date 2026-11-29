@@ -1,0 +1,8 @@
+dataset: visa
+feature: F-DINO-16
+steps: 95000
+ckpt_steps: [60000, 80000, 95000]
+init_from:
+  ckpt: runs/visa16_dit/ckpt/ema_step40000.pt
+  step: 40000
+  warmup: 1000

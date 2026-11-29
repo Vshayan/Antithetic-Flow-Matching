@@ -1,0 +1,5 @@
+# DiT-B without attention: every patch is predicted from itself alone, MVTec AD, 16 x 16.
+dataset: mvtec
+feature: F-DINO-16
+model:
+  token_mixing: false

@@ -1,0 +1,4 @@
+# MVTec AD: 40k steps (about 1,570 epochs of the 3,267 training images left after the held-out split).
+dataset: mvtec
+model:
+  grad_checkpoint: true

@@ -1,0 +1,9 @@
+# Wide U-Net (base width 384, multipliers 1, 2, attention at both resolutions), MVTec AD, 16 x 16.
+dataset: mvtec
+feature: F-DINO-16
+model:
+  arch: unet
+  base: 384
+  mult: [1, 2]
+  num_res: 2
+  attn_levels: [0, 1]

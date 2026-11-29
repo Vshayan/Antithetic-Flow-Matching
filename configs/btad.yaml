@@ -1,0 +1,6 @@
+# BTAD: 20k steps (about 1,580 epochs of its 1,619 training images, close to MVTec AD).
+dataset: btad
+model:
+  grad_checkpoint: true
+steps: 20000
+ckpt_steps: [10000, 20000]

@@ -1,0 +1,6 @@
+# The U-Net of the Flow Mismatching code (third_party/flow_mismatching), MVTec AD, 16 x 16.
+dataset: mvtec
+feature: F-DINO-16
+model:
+  arch: fmunet
+  channel_mult: [1, 1, 2, 2, 4]
