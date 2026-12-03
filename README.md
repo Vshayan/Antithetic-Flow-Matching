@@ -1,5 +1,7 @@
 # AFR: Antithetic Flow-Matching Residuals for Multi-Class Anomaly Detection
 
+**Paper:** [arXiv:2612.01546](https://arxiv.org/abs/2612.01546) | **Models:** [Hugging Face](https://huggingface.co/Vshayan3/AFR) and [GitHub releases](https://github.com/Vshayan/Antithetic-Flow-Matching/releases)
+
 AFR detects and localizes defects with one flow-matching model trained on the normal images of all categories of a dataset, without
 category labels. The model works on frozen DINOv2 patch features. To score a test image, its features are noised at 10 levels with one
 antithetic noise pair (+e, -e), shared by all levels, the model predicts the clean features from each noisy version, and the anomaly score
@@ -67,8 +69,15 @@ The flow model is trained on the rest. The held-out images used in the paper are
 
 ## Quick start with the released checkpoints
 
-Download `afr_mvtec.pt`, `afr_visa.pt` and `afr_btad.pt` (EMA weights, about 520 MB each) from the
-[releases page](https://github.com/Vshayan/Antithetic-Flow-Matching/releases) into `checkpoints/`.
+Download `afr_mvtec.pt`, `afr_visa.pt` and `afr_btad.pt` (EMA weights, about 520 MB each) into `checkpoints/`, either from
+[Hugging Face](https://huggingface.co/Vshayan3/AFR):
+
+```bash
+pip install huggingface_hub
+huggingface-cli download Vshayan3/AFR afr_mvtec.pt afr_visa.pt afr_btad.pt --local-dir checkpoints
+```
+
+or from the [releases page](https://github.com/Vshayan/Antithetic-Flow-Matching/releases). Then:
 
 ```bash
 python -m afr.features --dataset mvtec                          # DINOv2 features of all splits, about 9 GB for MVTec AD
@@ -115,6 +124,17 @@ configs/        training configs: default.yaml, one per dataset, ablation/ (16 x
 splits/         held-out normal images
 scripts/        ablation.py, bootstrap.py, baselines/, supplementary/, figures/
 third_party/    the U-Net of Flow Mismatching (MIT), used by one ablation row
+```
+
+## Citation
+
+```bibtex
+@article{shashaani2026afr,
+  title   = {Antithetic Flow-Matching Residuals for Multi-Class Anomaly Detection},
+  author  = {Shashaani, Shayan and Tasca, Marco and Tayyub, Jawad},
+  journal = {arXiv preprint arXiv:2612.01546},
+  year    = {2026}
+}
 ```
 
 ## Acknowledgements
